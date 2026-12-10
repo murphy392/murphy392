@@ -31,9 +31,7 @@
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=fff&style=for-the-badge)
 
 ## 🎯 Roadmap.sh Projects
-
-<a href="https://roadmap.sh">
-    <a href="https://roadmap.sh"><img src="https://roadmap.sh/card/tall/6b1ae530cf097955a4fec9b0?variant=dark" alt="roadmap.sh"/></a>
+[![roadmap.sh](https://roadmap.sh/card/wide/6b1ae530cf097955a4fec9b0?variant=dark)](https://roadmap.sh)
 <br />
 <!--
 - [Backend Projects](https://github.com/pasindu-kavinda/backend-projects)
