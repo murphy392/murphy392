@@ -35,6 +35,7 @@
 ## 🎯 Roadmap.sh Projects
 [![roadmap.sh](https://roadmap.sh/card/wide/6b1ae530cf097955a4fec9b0?variant=dark)](https://roadmap.sh)
 <br />
+
 <!--
 - [Backend Projects](https://github.com/pasindu-kavinda/backend-projects)
 - [Frontend Projects](https://github.com/pasindu-kavinda/frontend-projects)
