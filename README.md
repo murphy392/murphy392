@@ -8,6 +8,8 @@
       alt="LinkedIn"
     />
   </a>
+
+  <p> :warning: Please be aware that this readme is still being worked on. ⚠️</p>
 </div>
 
 ### I am Craig Murphy
