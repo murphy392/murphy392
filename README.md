@@ -56,7 +56,7 @@ My name is Craig Murphy. I am a Senior Software Engineer who performs Site Relia
 
 
 ## 🎯 Roadmap.sh Projects
-[![roadmap.sh](https://roadmap.sh/card/wide/6b1ae530cf097955a4fec9b0?variant=dark)](https://roadmap.sh)
+<a href="https://roadmap.sh"><img src="https://roadmap.sh/card/wide/6b1ae530cf097955a4fec9b0?variant=dark" alt="roadmap.sh"/></a>
 <br />
 
 <!--
